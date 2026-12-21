@@ -1,7 +1,7 @@
 # 由发布流程手写维护：dmg 由本地构建（macOS 版没进 CI），升版本时改 version 与 sha256。
 cask "voanisa" do
-  version "1.2.5"
-  sha256 "b26143720834b816fd813f4eb35415a246871837dde3570a1839799d0d1d1024"
+  version "1.3.0"
+  sha256 "c410aea1e9fb4d6812206d1e7634a5ede535082b1d65e5ed3f8657765c731afb"
 
   url "https://github.com/Sha0huaZhang/Voanisa/releases/download/v#{version}/Voanisa-#{version}.dmg"
   name "Voanisa"
